@@ -1,0 +1,1 @@
+Op woensdag 19-04-2023 hadden wij het eerste gesprek met Marie. Voorafgaand aan dit gesprek hebben we aannames gemaakt en vragen bedacht om de opdracht duidelijker te krijgen en een overzicht te krijgen van 
