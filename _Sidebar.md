@@ -14,4 +14,4 @@
 
 **Testen**
 * [Eerste gesprek](https://github.com/PipHarsveld/podplaza/wiki/Eerste-gesprek)
-* [Tweede gesprek]()
+* [Tweede gesprek](https://github.com/PipHarsveld/podplaza/wiki/Tweede-gesprek)
