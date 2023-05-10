@@ -13,5 +13,5 @@
 * [Live website](https://github.com/PipHarsveld/podplaza/wiki/Live-website)
 
 **Testen**
-* [Eerste gesprek]()
+* [Eerste gesprek](https://github.com/PipHarsveld/podplaza/wiki/Eerste-gesprek)
 * [Tweede gesprek]()
