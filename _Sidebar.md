@@ -1,5 +1,5 @@
 **Analyseren**
-* [Debrief]()
+* [Debrief](https://github.com/PipHarsveld/podplaza/wiki/Debrief)
 * [User Scenario](https://github.com/PipHarsveld/podplaza/wiki/User-Scenario)
 * [Design Principles]()
 
