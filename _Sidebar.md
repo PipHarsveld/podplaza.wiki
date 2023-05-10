@@ -7,7 +7,7 @@
 * [Schetsen](https://github.com/PipHarsveld/podplaza/wiki/Schetsen)
 
 **Bouwen**
-* [Werkwijze]()
+* [Werkwijze](https://github.com/PipHarsveld/podplaza/wiki/Werkwijze)
 
 **Integreren**
 * [Live website]()
