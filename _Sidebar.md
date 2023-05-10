@@ -10,7 +10,7 @@
 * [Werkwijze](https://github.com/PipHarsveld/podplaza/wiki/Werkwijze)
 
 **Integreren**
-* [Live website]()
+* [Live website](https://github.com/PipHarsveld/podplaza/wiki/Live-website)
 
 **Testen**
 * [Eerste gesprek]()
