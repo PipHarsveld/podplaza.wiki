@@ -4,7 +4,7 @@
 * [Design Principles](https://github.com/PipHarsveld/podplaza/wiki/Design-Principles)
 
 **Ontwerpen**
-* [Schetsen]()
+* [Schetsen](https://github.com/PipHarsveld/podplaza/wiki/Schetsen)
 
 **Bouwen**
 * [Werkwijze]()
