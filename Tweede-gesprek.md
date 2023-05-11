@@ -25,7 +25,7 @@ Stel je voor je zit op een vrije avond op de bank na een dag werken, en je hebt 
 - Je ziet nu elke keer wanneer er gewisseld wordt van persoon die praat de naam van die persoon staan. Is dit goed? Of heb je dit liever bij elk scherm? Of juist liever helemaal niet en op een andere manier?
 
 
-**Testresultaten en gekregen feedback**
+### Testresultaten en gekregen feedback
 Marie vond het erg leuk dat ik gekozen had voor de podcast app in plaats van het verbeteren van de closed captions, die verder iedereen gekozen had. Bij de podcast zit wel extra uitdaging, omdat je nu ook niet de emotie van de gezichten en de context af kan lezen. Op dit moment van de app mist ze ook erg de emotie van de personen in het gesprek, en is het meer alsof ze een boek aan het lezen is. Marie gaf als tips om dit op te lossen door te werken met verschillende kleuren, typografie en lettergroottes en liet meerdere voorbeelden zien van kinetic typography. 
 
 Marie de basisfunctionaliteiten erg duidelijk en vanzelfsprekend, hiermee kwam ze goed uit de voeten. Wel had ze een mening over mijn dilemma met het weergeven van de naam van de spreker. Voor haar hoeft het niet elke keer erbij te staan, omdat ze het dan telkens moet lezen wat erg afleidt. Marie gaf aan dat het fijner zou zijn als er een visuele indicatie is over de spreker, zodat je wel meekrijgt wie er aan het woord is maar de focus nog wel ligt op wat er gezegd wordt. 
@@ -33,6 +33,3 @@ Marie de basisfunctionaliteiten erg duidelijk en vanzelfsprekend, hiermee kwam z
 Voor dit prototype heb ik geëxperimenteerd met het laten vibreren van de mobiel op het moment dat er iemand lacht in de podcast. Marie werd meteen enthousiast van deze originele toevoeging, maar zag ook een aantal uitdagingen. Tot nu toe heb ik een soort vibratie toegepast, waardoor het voor Marie niet duidelijk is hoe hard en op welke manier iemand lacht, dit zou door middel van hardere/zachtere en andere vibratiepatronen wel opgelost kunnen worden.
 
 Al met al heb ik enorm veel aan dit testmoment gehad en heb ik alles eruit gehaald wat ik eruit wilde halen. Ik heb antwoord gekregen op vragen die ik had opgesteld in mijn testplan, en enorm veel goede feedback van Marie gehad waar ik mee aan de slag kan!
-
-
-**Vervolgstappen**
