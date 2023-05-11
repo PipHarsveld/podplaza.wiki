@@ -11,6 +11,7 @@
 
 **Integreren**
 * [Live website](https://github.com/PipHarsveld/podplaza/wiki/Live-website)
+* [Installeren](https://github.com/PipHarsveld/podplaza/wiki/Installeren)
 
 **Testen**
 * [Eerste gesprek](https://github.com/PipHarsveld/podplaza/wiki/Eerste-gesprek)
