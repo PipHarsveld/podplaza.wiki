@@ -19,5 +19,5 @@
 * [Tweede gesprek](https://github.com/PipHarsveld/podplaza/wiki/Tweede-gesprek)
 * [Do's and don'ts](https://github.com/PipHarsveld/podplaza/wiki/Do's-en-dont's)
 
-
+**Reflecteren**
 * [Reflectie](https://github.com/PipHarsveld/podplaza/wiki/Reflectie)
