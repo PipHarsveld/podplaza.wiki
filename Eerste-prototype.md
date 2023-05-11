@@ -18,7 +18,7 @@ Aan de hand van deze schets ben ik de basis voor PodPlaza gaan uitwerken. Helaas
 
 
 ## Testbaar prototype
-<img src=https://github.com/PipHarsveld/podplaza/assets/54938035/40dabfd0-8cce-4b21-9c62-3f007a9fbb36 height=600px>
+<img src=https://github.com/PipHarsveld/podplaza/assets/54938035/40dabfd0-8cce-4b21-9c62-3f007a9fbb36 height=500px>
 
 Dit is het prototype waarmee ik het tweede gesprek met Marie ben ingegaan om het te testen. Wat mijn testplan was en welke feedback ik van Marie heb gekregen, kun je lezen op de pagina van [het tweede gesprek](https://github.com/PipHarsveld/podplaza/wiki/Tweede-gesprek).
 
