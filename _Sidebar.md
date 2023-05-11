@@ -18,3 +18,6 @@
 * [Eerste gesprek](https://github.com/PipHarsveld/podplaza/wiki/Eerste-gesprek)
 * [Tweede gesprek](https://github.com/PipHarsveld/podplaza/wiki/Tweede-gesprek)
 * [Do's and don'ts](https://github.com/PipHarsveld/podplaza/wiki/Do's-en-dont's)
+
+
+# [Reflectie](https://github.com/PipHarsveld/podplaza/wiki/Reflectie)
