@@ -1,4 +1,4 @@
-Voor dit tweede gesprek met Marie heb ik een [eerste prototype]() gemaakt, die ik graag wil testen. Zoals ik ook beschreven heb in mijn [do's and don'ts pagina bij testen](), is het belangrijk om voorafgaand een testplan op te stellen. Deze is hieronder te bekijken.
+Voor dit tweede gesprek met Marie heb ik een [eerste prototype](https://github.com/PipHarsveld/podplaza/wiki/Eerste-prototype) gemaakt, die ik graag wil testen. Zoals ik ook beschreven heb in mijn [do's and don'ts pagina bij testen](https://github.com/PipHarsveld/podplaza/wiki/Do's-en-dont's), is het belangrijk om voorafgaand een testplan op te stellen. Deze is hieronder te bekijken.
 
 
 ### Testplan
