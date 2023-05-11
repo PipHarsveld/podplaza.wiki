@@ -1,1 +1,1 @@
-cool
+Nadat ik wist wat ik wilde gaan maken, ben ik gaan bedenken hoe ik het coderen zou aanpakken. Ik heb dit project opgezet met vanilla html, css en javascript en ik gebruik geen frameworks, modules etc.
