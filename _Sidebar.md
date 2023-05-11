@@ -20,4 +20,4 @@
 * [Do's and don'ts](https://github.com/PipHarsveld/podplaza/wiki/Do's-en-dont's)
 
 
-# [Reflectie](https://github.com/PipHarsveld/podplaza/wiki/Reflectie)
+* [Reflectie](https://github.com/PipHarsveld/podplaza/wiki/Reflectie)
