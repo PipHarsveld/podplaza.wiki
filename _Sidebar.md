@@ -5,6 +5,7 @@
 
 **Ontwerpen**
 * [Eerste prototype](https://github.com/PipHarsveld/podplaza/wiki/Eerste-prototype)
+* [Eindproduct](https://github.com/PipHarsveld/podplaza/wiki/Eindproduct)
 
 **Bouwen**
 * [Werkwijze](https://github.com/PipHarsveld/podplaza/wiki/Werkwijze)
