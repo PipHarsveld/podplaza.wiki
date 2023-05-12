@@ -1,1 +1,11 @@
-Wauw
+Het eindproduct is te bewonderen op [deze website](https://pipharsveld.github.io/podplaza/public/).
+
+Ik heb ervoor gekozen om de podcastapp PodPlaza te maken. Deze app is speciaal gericht op de wensen en eisen van mijn toegewezen testpersoon; Marie. De app is daarom zo ontworpen dat het bruikbaar is voor mensen met én zonder een auditieve beperking. Voor deze app heb ik alleen de detailpagina gemaakt die de gebruiker ziet op het moment dat hij een podcast wil ervaren. Bij eventuele verdere uitwerking van PodPlaza zou er nog een overzichtpagina gemaakt kunnen worden waar de gebruiker alle podcasts kan zien en kan navigeren naar een podcast naar keuze.
+
+Marie gaf aan dat er wel transcripten aanwezig zijn voor podcasts, maar dat deze vaak saai en droog zijn. Verder is het voor Marie soms lastig om te weten wie er aan het woord is en worden geluiden als bijvoorbeeld muziek die niet goed overgebracht. Om aan te geven wie er aan het woord is, heb ik op de cover van de podcast elke spreken een eigen kleur gegeven. Vervolgens, als deze persoon aan het woord is, veranderd de achtergrondkleur en wordt het voor de gebruiker duidelijk wie er aan het woord is zonder constant de naam van de persoon te moeten lezen. Om de sfeer en emotie van de podcast wat beter over te brengen, ben ik aan de slag gegaan met vibratie. Zodra iemand lacht begint de telefoon te trillen, zodat Marie meekrijgt dat er gelachen wordt. Dit is een fijne manier om de gebruiker te laten weten dat er gelachen wordt, zonder dat het te veel afleidt van de podcast. Tot slot had Marie ook moeite met bijvoorbeeld "[introtune]" aangezien zij niet meekrijgt wat voor soort muziek er wordt afgespeeld en wat de beat is. Om dit op te lossen heb ik met een online tool de muziek gevisualised en daar een video van gemaakt, die ik vervolgens in de app heb geplaatst. Zo kan Marie ook de muziek ervaren en krijgt ze een beter beeld van de sfeer van de podcast.
+
+Ik hoop dat ik door het maken van deze app Marie een goede podcastervaring kan geven en dat ze tevreden is met de oplossingen die ik heb gevonden. Ik ben trots op het eindresultaat maar weet wel dat ik er nog veel meer uit had kunnen halen als dit vak langer was dan deze drie korte weken. Wel heb ik veel geleerd over het ontwerpen voor één specifiek persoon en het testen met mensen met een beperking, en hoe ongelooflijk belangrijk dit is in een ontwerpproces!
+
+https://github.com/PipHarsveld/podplaza/assets/54938035/ef167c8a-df7b-4154-ba96-1ad9480c9ae6
+
+
